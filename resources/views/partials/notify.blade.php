@@ -1,5 +1,5 @@
 <!-- notify js -->
-<script src='{{ asset('public/qrpay/js/bootstrap-notify.min.js') }}'></script>
+<script src='{{ asset('public/Wadaagpay/js/bootstrap-notify.min.js') }}'></script>
 
 <script>
     // Show Laravel Error Messages----------------------------------------------
